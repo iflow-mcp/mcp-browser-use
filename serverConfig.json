@@ -1,0 +1,3 @@
+{
+    "serverConfig": "{\"mcpServers\":{\"mcp-browser-use\":{\"command\":\"uvx\",\"args\":[\"--from\",\"iflow-mcp_mcp-browser-use\",\"mcp-browser-use\"],\"values\":{}}}}"
+}

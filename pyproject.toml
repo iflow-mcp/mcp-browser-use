@@ -1,5 +1,5 @@
 [project]
-name = "mcp-browser-use"
+name = "iflow-mcp_mcp-browser-use"
 version = "0.1.0"
 description = "A MCP server project"
 readme = "README.md"
